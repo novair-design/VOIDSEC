@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b0d">
+  <meta name="description" content="VOIDSEC — laboratório independente de estudos em segurança da informação e tecnologia.">
+  <title>VOIDSEC — Security Lab</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090b0d;--panel:#101417;--line:#202a2b;--text:#e8eeee;--muted:#8b9998;--green:#8cffb4;--green2:#42d982}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#10251b 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{height:76px;border-bottom:1px solid #ffffff12;display:flex;align-items:center;position:sticky;top:0;background:#090b0de8;backdrop-filter:blur(14px);z-index:5}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.16em;font-size:18px}.brand span{color:var(--green)}nav{display:flex;gap:26px;color:var(--muted);font-size:13px}nav a:hover,.textlink:hover{color:var(--green)}
+    .hero{min-height:590px;display:flex;align-items:center;padding:90px 0 100px}.eyebrow{color:var(--green);font:12px/1.4 ui-monospace,SFMono-Regular,monospace;letter-spacing:.2em;text-transform:uppercase}
+    h1{font-size:clamp(48px,8vw,88px);line-height:.98;letter-spacing:-.065em;margin:24px 0;max-width:850px}h1 span{color:var(--green)}.lead{max-width:620px;color:#aab5b3;font-size:18px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.button{padding:12px 19px;border:1px solid var(--green);color:#07120b;background:var(--green);font-size:13px;font-weight:750;letter-spacing:.03em}.button.secondary{background:transparent;color:var(--text);border-color:#34413d}.button:hover{filter:brightness(1.08)}
+    .terminal{margin-top:64px;border:1px solid var(--line);background:#0b1010;border-radius:8px;max-width:680px;overflow:hidden;box-shadow:0 20px 80px #0005}.termbar{padding:11px 15px;border-bottom:1px solid var(--line);color:var(--muted);font:11px ui-monospace,monospace}.dots{color:var(--green);letter-spacing:5px;margin-right:12px}.term{padding:18px 20px;font:13px/2 ui-monospace,SFMono-Regular,monospace;color:#a8b6b0}.term b{color:var(--green);font-weight:500}.term .dim{color:#63716b}
+    section{padding:76px 0;border-top:1px solid #ffffff10}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:30px}h2{font-size:30px;letter-spacing:-.04em;margin:8px 0}.section-head p,.about p{color:var(--muted);max-width:560px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(145deg,#111819,#0d1113);border:1px solid var(--line);padding:24px;min-height:190px}.num{font:12px ui-monospace,monospace;color:var(--green)}.card h3{font-size:17px;margin:20px 0 8px}.card p{font-size:14px;color:var(--muted);margin:0}.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}.principles{display:grid;gap:12px}.principle{padding:15px 17px;border-left:2px solid var(--green);background:#101617;color:#c1cbc7;font-size:14px}
+    .status{display:inline-flex;align-items:center;gap:9px;color:var(--green);font:12px ui-monospace,monospace;border:1px solid #294334;padding:7px 10px;margin-top:22px}.status:before{content:"";width:6px;height:6px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green)}
+    footer{border-top:1px solid #ffffff12;padding:25px 0;color:#71807a;font:12px ui-monospace,monospace}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:720px){nav{gap:13px;font-size:11px}.hero{min-height:auto;padding:85px 0}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:28px}.section-head{display:block}.lead{font-size:16px}}@media(max-width:430px){nav a:nth-child(2),nav a:nth-child(3){display:none}.wrap{width:min(100% - 30px,1080px)}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#inicio">VOID<span>SEC</span></a><nav aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#areas">Áreas</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav></div></header>
+<main>
+  <section class="hero" id="inicio"><div class="wrap">
+    <div class="eyebrow">Independent security lab · 2026</div>
+    <h1>Explore. Understand.<br><span>Secure.</span></h1>
+    <p class="lead">Um espaço independente para estudar tecnologia, compreender vulnerabilidades e desenvolver práticas de segurança da informação com responsabilidade.</p>
+    <div class="actions"><a class="button" href="#projetos">EXPLORAR PROJETOS ↘</a><a class="button secondary" href="#sobre">CONHECER A VOIDSEC</a></div>
+    <div class="terminal" aria-label="Apresentação visual"><div class="termbar"><span class="dots">● ● ●</span> voidsec@lab:~</div><div class="term"><div><b>$</b> whoami</div><div>independent_security_researcher</div><div><b>$</b> mission --show</div><div>Learn continuously. Test responsibly. Share knowledge.</div><div class="dim"># conhecimento com responsabilidade</div><div><b>$</b> <span class="dim">_</span></div></div></div>
+  </div></section>
+  <section id="sobre"><div class="wrap about"><div><div class="eyebrow">01 / Sobre</div><h2>Conhecimento antes de ferramenta.</h2><p>A VOIDSEC é uma marca pessoal e laboratório de estudos em construção, voltado à exploração prática de segurança digital. O objetivo é documentar aprendizados, experimentos controlados e evolução técnica de forma clara e verificável.</p><div class="status">LABORATÓRIO EM DESENVOLVIMENTO</div></div><div class="principles"><div class="principle">Testes somente em sistemas próprios ou com autorização explícita.</div><div class="principle">Documentação honesta: resultados, limites e aprendizados.</div><div class="principle">Privacidade, ética e segurança como princípios fundamentais.</div></div></div></section>
+  <section id="areas"><div class="wrap"><div class="section-head"><div><div class="eyebrow">02 / Áreas de estudo</div><h2>Fundamentos em foco.</h2></div><p>Trilhas que podem orientar os estudos e os próximos projetos documentados.</p></div><div class="grid">
+    <article class="card"><div class="num">[ 01 ]</div><h3>Redes e infraestrutura</h3><p>Protocolos, endereçamento, serviços, arquitetura e análise de tráfego.</p></article>
+    <article class="card"><div class="num">[ 02 ]</div><h3>Segurança web</h3><p>Conceitos de aplicações web, autenticação, sessões e vulnerabilidades comuns.</p></article>
+    <article class="card"><div class="num">[ 03 ]</div><h3>Linux e automação</h3><p>Terminal, administração básica, scripts e ferramentas para ambientes de laboratório.</p></article>
+  </div></div></section>
+  <section id="projetos"><div class="wrap"><div class="section-head"><div><div class="eyebrow">03 / Projetos e relatórios</div><h2>Construindo o laboratório.</h2></div></div><div class="grid">
+    <article class="card"><div class="num">PROJECT_001 · PLANEJADO</div><h3>Laboratório de redes</h3><p>Ambiente controlado para praticar fundamentos de rede e registrar procedimentos.</p></article>
+    <article class="card"><div class="num">PROJECT_002 · PLANEJADO</div><h3>Estudos de segurança web</h3><p>Exercícios em aplicações intencionalmente vulneráveis, com escopo autorizado.</p></article>
+    <article class="card"><div class="num">REPORTS · EM BREVE</div><h3>Relatórios técnicos</h3><p>Registros de testes, metodologia, evidências e correções aprendidas.</p></article>
+  </div></div></section>
+  <section id="contato"><div class="wrap"><div class="eyebrow">04 / Contato</div><h2>Em construção.</h2><p class="lead">Os canais públicos da VOIDSEC serão adicionados quando estiverem configurados.</p></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 VOIDSEC — INDEPENDENT SECURITY LAB</span><span>ETHICAL · AUTHORIZED · TRANSPARENT</span></div></footer>
+</body></html>
